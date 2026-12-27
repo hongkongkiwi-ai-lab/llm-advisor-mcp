@@ -1,0 +1,14 @@
+{
+  "name": "llm-advisor-mcp",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "invocation_logs": true
+    }
+  }
+  // Optional Bearer auth secret for /mcp (leave unset for unauthenticated access):
+  //   wrangler secret put MCP_API_KEY
+}
